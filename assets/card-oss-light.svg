@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="198" viewBox="0 0 430 198" role="img" aria-label="Contribution Ledger — Searchable index of 107 retained merged PRs">
+  <title>Contribution Ledger — Searchable index of 107 retained merged PRs</title>
+  <defs>
+    <clipPath id="card-oss-light">
+      <rect x="0.5" y="0.5" width="429" height="197" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card-oss-light)">
+    <rect width="430" height="198" fill="#ffffff"/>
+    <rect x="0" y="0" width="4" height="198" fill="#0b6e4f"/>
+
+    
+    <g>
+      <!-- main branch -->
+      <line x1="326" y1="74" x2="398" y2="74" stroke="#0b6e4f" stroke-width="2"/>
+      <!-- merged feature branches -->
+      <path d="M 332 74 C 338 50, 344 40, 356 40 L 368 40 C 378 40, 382 54, 386 74" fill="none" stroke="#1d4ed8" stroke-width="1.4"/>
+      <path d="M 344 74 C 349 58, 354 54, 362 54 L 369 54 C 374 54, 377 62, 379 74" fill="none" stroke="#0b6e4f" stroke-width="1.4" opacity="0.8"/>
+      <!-- commits -->
+      <circle cx="332" cy="74" r="3.6" fill="#ffffff" stroke="#0b6e4f" stroke-width="1.8"/>
+      <circle cx="356" cy="40" r="3.4" fill="#1d4ed8"/>
+      <circle cx="364" cy="54" r="3.2" fill="#0b6e4f"/>
+      <circle cx="379" cy="74" r="3.8" fill="#0b6e4f"/>
+      <circle cx="394" cy="74" r="3.8" fill="#0b6e4f"/>
+      <text x="326" y="34" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="8" font-weight="600" fill="#0b6e4f">MERGED · 107</text>
+    </g>
+
+    <!-- eyebrow -->
+    <text x="24" y="32" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#0b6e4f">OPEN SOURCE · 38 REPOS</text>
+
+    <!-- title -->
+    <text x="24" y="60" font-family="Iowan Old Style, Charter, Georgia, Times New Roman, serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#102a5c">Contribution Ledger</text>
+
+    <!-- subtle live label -->
+    <text x="24" y="79" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#7b8796">garvit-pandia-open-source.gpsites.workers.dev</text>
+
+    <!-- description lines -->
+    <text x="24" y="109" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">Searchable index of 107 retained merged PRs</text>
+    <text x="24" y="128" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">with test notes, diff scope &amp; revert tracking.</text>
+
+    <!-- bottom divider -->
+    <line x1="24" y1="145" x2="406" y2="145" stroke="#e9eef4" stroke-width="1"/>
+
+    <!-- tech pills -->
+    <rect x="24" y="156" width="80" height="21" rx="4" fill="#f1f4f9" stroke="#d2dae4" stroke-width="0.9"/><text x="64.0" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#334155">107 merged</text><rect x="110.0" y="156" width="118" height="21" rx="4" fill="#f1f4f9" stroke="#d2dae4" stroke-width="0.9"/><text x="169.2" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#334155">Regression tests</text>
+  </g>
+  <rect x="0.5" y="0.5" width="429" height="197" rx="10" fill="none" stroke="#d2dae4" stroke-width="1"/>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="198" viewBox="0 0 430 198" role="img" aria-label="Website Portfolio — 8 live client websites and 19 interactive demos">
+  <title>Website Portfolio — 8 live client websites and 19 interactive demos</title>
+  <defs>
+    <clipPath id="card-portfolio-light">
+      <rect x="0.5" y="0.5" width="429" height="197" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card-portfolio-light)">
+    <rect width="430" height="198" fill="#ffffff"/>
+    <rect x="0" y="0" width="4" height="198" fill="#1d4ed8"/>
+
+    
+    <g>
+      <rect x="322" y="28" width="52" height="36" rx="4" fill="#ffffff" stroke="#b6c2d0" stroke-width="1.2"/>
+      <line x1="322" y1="36" x2="374" y2="36" stroke="#d2dae4" stroke-width="1"/>
+      <circle cx="328" cy="32" r="1.4" fill="#b8c4d4"/>
+      <rect x="328" y="42" width="22" height="14" rx="2" fill="#eaf0fd" stroke="#1d4ed8" stroke-width="0.8"/>
+      <line x1="354" y1="45" x2="368" y2="45" stroke="#b6c2d0" stroke-width="1.4"/>
+      <line x1="354" y1="50" x2="365" y2="50" stroke="#d2dae4" stroke-width="1.4"/>
+
+      <rect x="348" y="50" width="54" height="38" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.2"/>
+      <line x1="348" y1="58" x2="402" y2="58" stroke="#d2dae4" stroke-width="1"/>
+      <circle cx="354" cy="54" r="1.4" fill="#0b6e4f"/>
+      <circle cx="359" cy="54" r="1.4" fill="#b8c4d4"/>
+      <rect x="354" y="64" width="42" height="7" rx="1.5" fill="#e6f4ee"/>
+      <rect x="354" y="75" width="19" height="7" rx="1.5" fill="#f1f4f9" stroke="#d2dae4" stroke-width="0.7"/>
+      <rect x="377" y="75" width="19" height="7" rx="1.5" fill="#f1f4f9" stroke="#d2dae4" stroke-width="0.7"/>
+    </g>
+
+    <!-- eyebrow -->
+    <text x="24" y="32" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#1d4ed8">PORTFOLIO · 27 BUILDS</text>
+
+    <!-- title -->
+    <text x="24" y="60" font-family="Iowan Old Style, Charter, Georgia, Times New Roman, serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#102a5c">Website Portfolio</text>
+
+    <!-- subtle live label -->
+    <text x="24" y="79" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#7b8796">sites.garvitpandia.me</text>
+
+    <!-- description lines -->
+    <text x="24" y="109" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">8 live client websites and 19 interactive demos</text>
+    <text x="24" y="128" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">presented in a filterable browser gallery.</text>
+
+    <!-- bottom divider -->
+    <line x1="24" y1="145" x2="406" y2="145" stroke="#e9eef4" stroke-width="1"/>
+
+    <!-- tech pills -->
+    <rect x="24" y="156" width="44" height="21" rx="4" fill="#f1f4f9" stroke="#d2dae4" stroke-width="0.9"/><text x="46.0" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#334155">HTML</text><rect x="74" y="156" width="44" height="21" rx="4" fill="#f1f4f9" stroke="#d2dae4" stroke-width="0.9"/><text x="96.0" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#334155">CSS</text><rect x="124" y="156" width="80" height="21" rx="4" fill="#f1f4f9" stroke="#d2dae4" stroke-width="0.9"/><text x="164.0" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#334155">JavaScript</text>
+  </g>
+  <rect x="0.5" y="0.5" width="429" height="197" rx="10" fill="none" stroke="#d2dae4" stroke-width="1"/>
+</svg>

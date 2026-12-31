@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="198" viewBox="0 0 430 198" role="img" aria-label="macOS Big Sur — React reducer window manager with drag, resize,">
+  <title>macOS Big Sur — React reducer window manager with drag, resize,</title>
+  <defs>
+    <clipPath id="card-macos-dark">
+      <rect x="0.5" y="0.5" width="429" height="197" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card-macos-dark)">
+    <rect width="430" height="198" fill="#0d1117"/>
+    <rect x="0" y="0" width="4" height="198" fill="#3fb950"/>
+
+    
+    <g>
+      <rect x="320" y="28" width="84" height="58" rx="6" fill="#0d1117" stroke="#444c56" stroke-width="1.2"/>
+      <line x1="320" y1="40" x2="404" y2="40" stroke="#30363d" stroke-width="1"/>
+      <circle cx="329" cy="34" r="2.2" fill="#f87171"/>
+      <circle cx="337" cy="34" r="2.2" fill="#fbbf24"/>
+      <circle cx="345" cy="34" r="2.2" fill="#34d399"/>
+      <!-- sidebar -->
+      <rect x="321" y="40.5" width="22" height="44.5" fill="#161b22"/>
+      <line x1="343" y1="40" x2="343" y2="86" stroke="#30363d" stroke-width="0.9"/>
+      <line x1="326" y1="49" x2="338" y2="49" stroke="#444c56" stroke-width="1.5"/>
+      <line x1="326" y1="56" x2="336" y2="56" stroke="#30363d" stroke-width="1.5"/>
+      <line x1="326" y1="63" x2="337" y2="63" stroke="#30363d" stroke-width="1.5"/>
+      <!-- terminal prompt lines -->
+      <text x="349" y="54" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="8.5" font-weight="600" fill="#3fb950">~ %</text>
+      <line x1="369" y1="51" x2="394" y2="51" stroke="#58a6ff" stroke-width="1.5"/>
+      <line x1="349" y1="62" x2="386" y2="62" stroke="#444c56" stroke-width="1.3"/>
+      <line x1="349" y1="69" x2="378" y2="69" stroke="#30363d" stroke-width="1.3"/>
+      <!-- mini dock -->
+      <rect x="336" y="79" width="52" height="10" rx="4" fill="#1c222b" stroke="#444c56" stroke-width="0.9"/>
+      <circle cx="345" cy="84" r="2.2" fill="#58a6ff"/>
+      <circle cx="353" cy="84" r="2.2" fill="#3fb950"/>
+      <circle cx="361" cy="84" r="2.2" fill="#8b949e"/>
+      <circle cx="369" cy="84" r="2.2" fill="#d29922"/>
+      <circle cx="377" cy="84" r="2.2" fill="#58a6ff" opacity="0.5"/>
+    </g>
+
+    <!-- eyebrow -->
+    <text x="24" y="32" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#3fb950">BROWSER OS · 11 APPS</text>
+
+    <!-- title -->
+    <text x="24" y="60" font-family="Iowan Old Style, Charter, Georgia, Times New Roman, serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#f0f6fc">macOS Big Sur</text>
+
+    <!-- subtle live label -->
+    <text x="24" y="79" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#6e7681">mac-os-gules.vercel.app  ·  source</text>
+
+    <!-- description lines -->
+    <text x="24" y="109" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">React reducer window manager with drag, resize,</text>
+    <text x="24" y="128" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">Finder, Terminal on a virtual FS &amp; 184 unit tests.</text>
+
+    <!-- bottom divider -->
+    <line x1="24" y1="145" x2="406" y2="145" stroke="#1a212b" stroke-width="1"/>
+
+    <!-- tech pills -->
+    <rect x="24" y="156" width="67" height="21" rx="4" fill="#1c222b" stroke="#30363d" stroke-width="0.9"/><text x="57.6" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#c9d1d9">React 19</text><rect x="97.2" y="156" width="80" height="21" rx="4" fill="#1c222b" stroke="#30363d" stroke-width="0.9"/><text x="137.2" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#c9d1d9">TypeScript</text><rect x="183.2" y="156" width="74" height="21" rx="4" fill="#1c222b" stroke="#30363d" stroke-width="0.9"/><text x="220.0" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#c9d1d9">184 tests</text>
+  </g>
+  <rect x="0.5" y="0.5" width="429" height="197" rx="10" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>

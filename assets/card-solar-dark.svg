@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="198" viewBox="0 0 430 198" role="img" aria-label="Solar System Model — Keplerian orbits solved from JPL elements,">
+  <title>Solar System Model — Keplerian orbits solved from JPL elements,</title>
+  <defs>
+    <clipPath id="card-solar-dark">
+      <rect x="0.5" y="0.5" width="429" height="197" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card-solar-dark)">
+    <rect width="430" height="198" fill="#0d1117"/>
+    <rect x="0" y="0" width="4" height="198" fill="#58a6ff"/>
+
+    
+    <g>
+      <ellipse cx="364" cy="58" rx="42" ry="15" transform="rotate(-16 364 58)" fill="none" stroke="#444c56" stroke-width="1"/>
+      <ellipse cx="364" cy="58" rx="28" ry="10.5" transform="rotate(14 364 58)" fill="none" stroke="#58a6ff" stroke-width="1.1" opacity="0.75"/>
+      <ellipse cx="364" cy="58" rx="17" ry="6.5" transform="rotate(-24 364 58)" fill="none" stroke="#3fb950" stroke-width="1.1" opacity="0.7"/>
+      <circle cx="364" cy="58" r="8" fill="#f0b429" opacity="0.18"/>
+      <circle cx="364" cy="58" r="4.5" fill="#f0b429"/>
+      <circle cx="390" cy="62" r="2.8" fill="#58a6ff"/>
+      <circle cx="326" cy="68" r="2.4" fill="#3fb950"/>
+      <circle cx="379" cy="49" r="2" fill="#8b949e"/>
+      <circle cx="340" cy="34" r="1.1" fill="#484f58"/>
+      <circle cx="398" cy="36" r="1.2" fill="#484f58"/>
+      <circle cx="392" cy="84" r="1.1" fill="#484f58"/>
+      <circle cx="352" cy="82" r="1.0" fill="#484f58"/>
+    </g>
+
+    <!-- eyebrow -->
+    <text x="24" y="32" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#58a6ff">WEBGL · ASTRONOMY</text>
+
+    <!-- title -->
+    <text x="24" y="60" font-family="Iowan Old Style, Charter, Georgia, Times New Roman, serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#f0f6fc">Solar System Model</text>
+
+    <!-- subtle live label -->
+    <text x="24" y="79" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#6e7681">solar.garvitpandia.me  ·  source</text>
+
+    <!-- description lines -->
+    <text x="24" y="109" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">Keplerian orbits solved from JPL elements,</text>
+    <text x="24" y="128" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">~8,900 catalogue stars &amp; instanced asteroid belts.</text>
+
+    <!-- bottom divider -->
+    <line x1="24" y1="145" x2="406" y2="145" stroke="#1a212b" stroke-width="1"/>
+
+    <!-- tech pills -->
+    <rect x="24" y="156" width="67" height="21" rx="4" fill="#1c222b" stroke="#30363d" stroke-width="0.9"/><text x="57.6" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#c9d1d9">Three.js</text><rect x="97.2" y="156" width="80" height="21" rx="4" fill="#1c222b" stroke="#30363d" stroke-width="0.9"/><text x="137.2" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#c9d1d9">TypeScript</text><rect x="183.2" y="156" width="44" height="21" rx="4" fill="#1c222b" stroke="#30363d" stroke-width="0.9"/><text x="205.2" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#c9d1d9">KTX2</text>
+  </g>
+  <rect x="0.5" y="0.5" width="429" height="197" rx="10" fill="none" stroke="#30363d" stroke-width="1"/>
+</svg>

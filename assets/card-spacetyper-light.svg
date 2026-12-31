@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="198" viewBox="0 0 430 198" role="img" aria-label="Space Typer — Fast-paced browser typing arcade game with">
+  <title>Space Typer — Fast-paced browser typing arcade game with</title>
+  <defs>
+    <clipPath id="card-spacetyper-light">
+      <rect x="0.5" y="0.5" width="429" height="197" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card-spacetyper-light)">
+    <rect width="430" height="198" fill="#ffffff"/>
+    <rect x="0" y="0" width="4" height="198" fill="#b45309"/>
+
+    
+    <g>
+      <!-- radar reticle / falling trajectory -->
+      <rect x="322" y="28" width="80" height="58" rx="6" fill="#f6f8fb" stroke="#b6c2d0" stroke-width="1.1"/>
+      <line x1="336" y1="36" x2="348" y2="52" stroke="#1d4ed8" stroke-width="1" stroke-dasharray="2 2" opacity="0.7"/>
+      <line x1="382" y1="34" x2="372" y2="58" stroke="#0b6e4f" stroke-width="1" stroke-dasharray="2 2" opacity="0.7"/>
+      <circle cx="348" cy="52" r="2.8" fill="#1d4ed8"/>
+      <circle cx="372" cy="58" r="2.8" fill="#0b6e4f"/>
+      <!-- glowing target keys -->
+      <rect x="331" y="64" width="16" height="14" rx="2.5" fill="#ffffff" stroke="#1d4ed8" stroke-width="1"/>
+      <text x="339" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" fill="#1d4ed8">T</text>
+      <rect x="351" y="64" width="16" height="14" rx="2.5" fill="#ffffff" stroke="#b6c2d0" stroke-width="1"/>
+      <text x="359" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" fill="#334155">Y</text>
+      <rect x="371" y="64" width="16" height="14" rx="2.5" fill="#ffffff" stroke="#0b6e4f" stroke-width="1"/>
+      <text x="379" y="74" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" fill="#0b6e4f">P</text>
+      <!-- falling word pill -->
+      <rect x="333" y="34" width="32" height="11" rx="2" fill="#eaf0fd" stroke="#1d4ed8" stroke-width="0.8"/>
+      <text x="349" y="42" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="6.8" font-weight="700" fill="#1d4ed8">ORBIT</text>
+    </g>
+
+    <!-- eyebrow -->
+    <text x="24" y="32" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#b45309">ARCADE · GAMEPLAY</text>
+
+    <!-- title -->
+    <text x="24" y="60" font-family="Iowan Old Style, Charter, Georgia, Times New Roman, serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#102a5c">Space Typer</text>
+
+    <!-- subtle live label -->
+    <text x="24" y="79" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#7b8796">spacetyper.garvitpandia.me</text>
+
+    <!-- description lines -->
+    <text x="24" y="109" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">Fast-paced browser typing arcade game with</text>
+    <text x="24" y="128" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">difficulty tuned via simulated typists.</text>
+
+    <!-- bottom divider -->
+    <line x1="24" y1="145" x2="406" y2="145" stroke="#e9eef4" stroke-width="1"/>
+
+    <!-- tech pills -->
+    <rect x="24" y="156" width="80" height="21" rx="4" fill="#f1f4f9" stroke="#d2dae4" stroke-width="0.9"/><text x="64.0" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#334155">TypeScript</text><rect x="110.0" y="156" width="54" height="21" rx="4" fill="#f1f4f9" stroke="#d2dae4" stroke-width="0.9"/><text x="137.2" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#334155">Canvas</text><rect x="170.4" y="156" width="80" height="21" rx="4" fill="#f1f4f9" stroke="#d2dae4" stroke-width="0.9"/><text x="210.4" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#334155">Playwright</text>
+  </g>
+  <rect x="0.5" y="0.5" width="429" height="197" rx="10" fill="none" stroke="#d2dae4" stroke-width="1"/>
+</svg>
