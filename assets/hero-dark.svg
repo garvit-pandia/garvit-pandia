@@ -1,80 +1,131 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="260" viewBox="0 0 880 260" role="img" aria-label="Garvit Pandia — Web Developer and Open Source Contributor">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="290" viewBox="0 0 880 290" role="img" aria-label="Garvit Pandia — Web Developer and Open Source Contributor">
   <title>Garvit Pandia — Web Developer and Open Source Contributor</title>
   <defs>
-    <pattern id="hero-grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#1a212b" stroke-width="0.8"/>
+    <pattern id="hg-dark" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#1a2029" stroke-width="0.8"/>
     </pattern>
-    <linearGradient id="accent-bar-dark" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#58a6ff"/>
-      <stop offset="55%" stop-color="#3fb950"/>
-      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0.25"/>
-    </linearGradient>
-    <clipPath id="hero-clip-dark">
-      <rect x="0.5" y="0.5" width="879" height="259" rx="10"/>
+    <radialGradient id="hglow-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#3fb950" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#11161d" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sunglow-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fbbf24" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#fbbf24" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="hc-dark">
+      <rect x="0.5" y="0.5" width="879" height="289" rx="14"/>
     </clipPath>
+    <!-- Smooth orbit paths for animateMotion -->
+    <path id="orb1-dark" d="M 662,108 A 46,16 0 1,0 754,108 A 46,16 0 1,0 662,108"/>
+    <path id="orb2-dark" d="M 628,108 A 80,26 0 1,0 788,108 A 80,26 0 1,0 628,108"/>
+    <path id="orb3-dark" d="M 590,108 A 118,38 0 1,0 826,108 A 118,38 0 1,0 590,108"/>
   </defs>
 
-  <g clip-path="url(#hero-clip-dark)">
-    <rect width="880" height="260" fill="#0d1117"/>
-    <rect width="880" height="174" fill="url(#hero-grid-dark)"/>
-    <!-- recessed footer metric strip -->
-    <rect x="0" y="174" width="880" height="86" fill="#161b22"/>
-    <line x1="0" y1="174" x2="880" y2="174" stroke="#30363d" stroke-width="1"/>
-    <!-- top rule -->
-    <rect x="0" y="0" width="880" height="3" fill="url(#accent-bar-dark)"/>
+  <g clip-path="url(#hc-dark)">
+    <rect width="880" height="290" fill="#11161d"/>
+    <rect width="880" height="206" fill="url(#hg-dark)"/>
+    <!-- soft ambient halo behind orbital system -->
+    <circle cx="708" cy="108" r="165" fill="url(#hglow-dark)"/>
 
-    <line x1="10" y1="14" x2="18" y2="14" stroke="#484f58" stroke-width="1"/>
-  <line x1="14" y1="10" x2="14" y2="18" stroke="#484f58" stroke-width="1"/>
-  <line x1="862" y1="14" x2="870" y2="14" stroke="#484f58" stroke-width="1"/>
-  <line x1="866" y1="10" x2="866" y2="18" stroke="#484f58" stroke-width="1"/>
-  <line x1="10" y1="246" x2="18" y2="246" stroke="#484f58" stroke-width="1"/>
-  <line x1="14" y1="242" x2="14" y2="250" stroke="#484f58" stroke-width="1"/>
-  <line x1="862" y1="246" x2="870" y2="246" stroke="#484f58" stroke-width="1"/>
-  <line x1="866" y1="242" x2="866" y2="250" stroke="#484f58" stroke-width="1"/>
+    <!-- constellation hairline links -->
+    <g stroke="#2d333b" stroke-width="0.7" opacity="0.65">
+      <line x1="560" y1="40" x2="594" y2="62"/>
+      <line x1="594" y1="62" x2="618" y2="28"/>
+      <line x1="778" y1="34" x2="824" y2="58"/>
+      <line x1="824" y1="58" x2="842" y2="112"/>
+      <line x1="842" y1="112" x2="812" y2="162"/>
+      <line x1="590" y1="152" x2="648" y2="174"/>
+    </g>
+    <circle cx="560" cy="40" r="1.3" fill="#484f58" opacity="0.7"/>
+    <circle cx="594" cy="62" r="1.6" fill="#58a6ff" opacity="0.65"/>
+    <circle cx="618" cy="28" r="1.1" fill="#484f58" opacity="0.6"/>
+    <circle cx="652" cy="46" r="1.2" fill="#484f58" opacity="0.5"/>
+    <circle cx="778" cy="34" r="1.5" fill="#3fb950" opacity="0.65"/>
+    <circle cx="824" cy="58" r="1.2" fill="#484f58" opacity="0.6"/>
+    <circle cx="842" cy="112" r="1.7" fill="#58a6ff" opacity="0.55"/>
+    <circle cx="812" cy="162" r="1.3" fill="#484f58" opacity="0.6"/>
+    <circle cx="752" cy="180" r="1.5" fill="#3fb950" opacity="0.55"/>
+    <circle cx="648" cy="174" r="1.2" fill="#484f58" opacity="0.55"/>
+    <circle cx="590" cy="152" r="1.4" fill="#484f58" opacity="0.6"/>
+    <circle cx="572" cy="108" r="1.1" fill="#58a6ff" opacity="0.45"/>
+    <circle cx="798" cy="92" r="1.0" fill="#484f58" opacity="0.45"/>
+    <circle cx="676" cy="30" r="1.0" fill="#484f58" opacity="0.45"/>
+    <circle cx="732" cy="160" r="1.1" fill="#484f58" opacity="0.45"/>
+    <circle cx="628" cy="128" r="1.0" fill="#484f58" opacity="0.4"/>
 
-    
-  <g opacity="0.95">
-    <!-- drafting axes -->
-    <line x1="634" y1="92" x2="850" y2="92" stroke="#30363d" stroke-width="0.9" stroke-dasharray="3 3"/>
-    <line x1="742" y1="20" x2="742" y2="164" stroke="#30363d" stroke-width="0.9" stroke-dasharray="3 3"/>
-    <!-- degree ticks circle -->
-    <circle cx="742" cy="92" r="66" fill="none" stroke="#1a212b" stroke-width="1"/>
-    <!-- inclined Keplerian orbits -->
-    <ellipse cx="742" cy="92" rx="94" ry="30" transform="rotate(-14 742 92)" fill="none" stroke="#444c56" stroke-width="1"/>
-    <ellipse cx="742" cy="92" rx="68" ry="22" transform="rotate(18 742 92)" fill="none" stroke="#58a6ff" stroke-width="1.2" opacity="0.65"/>
-    <ellipse cx="742" cy="92" rx="42" ry="15" transform="rotate(-32 742 92)" fill="none" stroke="#3fb950" stroke-width="1.2" opacity="0.7"/>
-    <!-- subtle star dots -->
-    <circle cx="658" cy="50" r="1.4" fill="#484f58"/>
-    <circle cx="818" cy="44" r="1.6" fill="#58a6ff" opacity="0.6"/>
-    <circle cx="830" cy="130" r="1.2" fill="#484f58"/>
-    <circle cx="670" cy="138" r="1.5" fill="#3fb950" opacity="0.65"/>
-    <circle cx="712" cy="34" r="1.2" fill="#484f58"/>
-    <circle cx="776" cy="148" r="1.2" fill="#484f58"/>
-    <!-- orbital bodies -->
-    <circle cx="742" cy="92" r="10" fill="#f0b429" opacity="0.16"/>
-    <circle cx="742" cy="92" r="5.5" fill="#58a6ff"/>
-    <circle cx="802" cy="96" r="3.5" fill="#58a6ff"/>
-    <circle cx="802" cy="96" r="6.5" fill="none" stroke="#58a6ff" stroke-width="0.9" opacity="0.45"/>
-    <circle cx="706" cy="104" r="3.2" fill="#3fb950"/>
-    <circle cx="824" cy="70" r="2.6" fill="#8b949e"/>
-    <!-- coordinate annotation -->
-    <text x="640" y="156" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="8.5" fill="#6e7681">e = 0.0167 · J2000.0</text>
+    <!-- animated Keplerian orbital schematic -->
+    <g>
+      <circle cx="708" cy="108" r="88" fill="none" stroke="#2d333b" stroke-width="0.7" stroke-dasharray="2 4"/>
+      <line x1="574" y1="108" x2="842" y2="108" stroke="#2d333b" stroke-width="0.7" stroke-dasharray="3 4"/>
+      <line x1="708" y1="20" x2="708" y2="196" stroke="#2d333b" stroke-width="0.7" stroke-dasharray="3 4"/>
+
+      <!-- Outer orbit (-14deg) -->
+      <g transform="rotate(-14 708 108)">
+        <ellipse cx="708" cy="108" rx="118" ry="38" fill="none" stroke="#444c56" stroke-width="1"/>
+        <circle r="3.4" fill="#8b949e">
+          <animateMotion dur="28s" repeatCount="indefinite" begin="-8s">
+            <mpath href="#orb3-dark"/>
+          </animateMotion>
+        </circle>
+      </g>
+
+      <!-- Middle orbit (+16deg) -->
+      <g transform="rotate(16 708 108)">
+        <ellipse cx="708" cy="108" rx="80" ry="26" fill="none" stroke="#58a6ff" stroke-width="1.2" opacity="0.65"/>
+        <g>
+          <circle r="6.8" fill="#58a6ff" opacity="0.18"/>
+          <circle r="4.0" fill="#58a6ff"/>
+          <animateMotion dur="18s" repeatCount="indefinite" begin="-3s">
+            <mpath href="#orb2-dark"/>
+          </animateMotion>
+        </g>
+      </g>
+
+      <!-- Inner orbit (-28deg) -->
+      <g transform="rotate(-28 708 108)">
+        <ellipse cx="708" cy="108" rx="46" ry="16" fill="none" stroke="#3fb950" stroke-width="1.2" opacity="0.72"/>
+        <circle r="3.2" fill="#3fb950">
+          <animateMotion dur="11s" repeatCount="indefinite" begin="-5s">
+            <mpath href="#orb1-dark"/>
+          </animateMotion>
+        </circle>
+      </g>
+
+      <!-- pulsing central star -->
+      <circle cx="708" cy="108" r="18" fill="url(#sunglow-dark)">
+        <animate attributeName="r" values="16;22;16" dur="4.5s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="708" cy="108" r="6.2" fill="#fbbf24"/>
+      <circle cx="708" cy="108" r="3.2" fill="#fff7d6"/>
+
+      <text x="708" y="192" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="8.5" letter-spacing="0.9" fill="#6e7681">KEPLER · J2000.0 · 24.58°N 73.71°E</text>
+    </g>
+
+    <!-- left identity block -->
+    <g>
+      <!-- Monogram mark -->
+      <rect x="36" y="34" width="26" height="26" rx="7" fill="#12233d" stroke="#58a6ff" stroke-width="1" stroke-opacity="0.45"/>
+      <text x="49" y="51.5" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#58a6ff">GP</text>
+
+      <!-- live status dot + label -->
+      <circle cx="78" cy="47" r="3.6" fill="#3fb950">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="89" y="50.5" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="1.0" fill="#8b949e">UDAIPUR, INDIA  ·  B.TECH CSE '26  ·  OPEN SOURCE CONTRIBUTOR</text>
+
+      <!-- Display name -->
+      <text x="36" y="114" font-family="Iowan Old Style, Charter, Georgia, Times New Roman, serif" font-size="48" font-weight="700" letter-spacing="-1.2" fill="#f0f6fc">Garvit Pandia</text>
+
+      <!-- Crisp positioning line -->
+      <text x="36" y="148" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#c9d1d9">Web developer crafting interactive 3D worlds, fast client sites,</text>
+      <text x="36" y="172" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#c9d1d9">and regression-tested fixes for open source software.</text>
+    </g>
+
+    <!-- recessed bottom telemetry strip -->
+    <rect x="0" y="206" width="880" height="84" fill="#161b22"/>
+    <line x1="0" y1="206" x2="880" y2="206" stroke="#2d333b" stroke-width="1"/>
+    <text x="32" y="242" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#3fb950" letter-spacing="-0.6">107</text><text x="32" y="259" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#c9d1d9">Retained merged PRs</text><text x="32" y="274" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#6e7681">38 upstream repos</text><line x1="220" y1="220" x2="220" y2="270" stroke="#2d333b" stroke-width="1"/><text x="252" y="242" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#58a6ff" letter-spacing="-0.6">1.08M</text><text x="252" y="259" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#c9d1d9">Combined repo stars</text><text x="252" y="274" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#6e7681">frp · svelte · Chart.js</text><line x1="440" y1="220" x2="440" y2="270" stroke="#2d333b" stroke-width="1"/><text x="472" y="242" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#f0f6fc" letter-spacing="-0.6">8</text><text x="472" y="259" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#c9d1d9">Live client websites</text><text x="472" y="274" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#6e7681">in production</text><line x1="660" y1="220" x2="660" y2="270" stroke="#2d333b" stroke-width="1"/><text x="692" y="242" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#f0f6fc" letter-spacing="-0.6">27</text><text x="692" y="259" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#c9d1d9">Web builds &amp; demos</text><text x="692" y="274" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#6e7681">3D · OS · arcade</text>
   </g>
-
-    <!-- eyebrow pill -->
-    <rect x="36" y="30" width="8" height="8" rx="4" fill="#3fb950"/>
-    <text x="51" y="38" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#8b949e">UDAIPUR, INDIA  ·  B.TECH CSE '26  ·  OPEN SOURCE CONTRIBUTOR</text>
-
-    <!-- name -->
-    <text x="36" y="92" font-family="Iowan Old Style, Charter, Georgia, Times New Roman, serif" font-size="44" font-weight="700" letter-spacing="-1" fill="#f0f6fc">Garvit Pandia</text>
-
-    <!-- concise summary -->
-    <text x="36" y="124" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#c9d1d9">Web developer building interactive 3D apps, production client sites,</text>
-    <text x="36" y="146" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="500" fill="#c9d1d9">and regression-tested fixes for open source projects.</text>
-
-    <!-- metric cells -->
-    <text x="36" y="210" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#3fb950" letter-spacing="-0.5">107</text><text x="36" y="226" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#c9d1d9">Retained merged PRs</text><text x="36" y="240" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#6e7681">across 38 repos</text><line x1="238" y1="186" x2="238" y2="236" stroke="#30363d" stroke-width="1"/><text x="256" y="210" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#58a6ff" letter-spacing="-0.5">8</text><text x="256" y="226" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#c9d1d9">Live client websites</text><text x="256" y="240" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#6e7681">in production</text><line x1="440" y1="186" x2="440" y2="236" stroke="#30363d" stroke-width="1"/><text x="458" y="210" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#f0f6fc" letter-spacing="-0.5">27</text><text x="458" y="226" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#c9d1d9">Sites &amp; demos built</text><text x="458" y="240" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#6e7681">HTML · React · Next</text><line x1="642" y1="186" x2="642" y2="236" stroke="#30363d" stroke-width="1"/><text x="660" y="210" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#f0f6fc" letter-spacing="-0.5">3D</text><text x="660" y="226" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#c9d1d9">WebGL &amp; OS builds</text><text x="660" y="240" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#6e7681">Three.js · React 19</text>
-  </g>
-
-  <rect x="0.5" y="0.5" width="879" height="259" rx="10" fill="none" stroke="#30363d" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="879" height="289" rx="14" fill="none" stroke="#2d333b" stroke-width="1"/>
 </svg>

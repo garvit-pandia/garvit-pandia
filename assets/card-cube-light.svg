@@ -1,34 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="430" height="198" viewBox="0 0 430 198" role="img" aria-label="Cube³ — 3×3 Rubik&#x27;s cube simulator with exact integer">
-  <title>Cube³ — 3×3 Rubik&#x27;s cube simulator with exact integer</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="430" height="266" viewBox="0 0 430 266" role="img" aria-label="Cube³ — Exact integer 3×3 state, drag slices &amp; optimal solver.">
+  <title>Cube³ — Exact integer 3×3 state, drag slices &amp; optimal solver.</title>
   <defs>
-    <clipPath id="card-cube-light">
-      <rect x="0.5" y="0.5" width="429" height="197" rx="10"/>
+    <clipPath id="cc-cube-light">
+      <rect x="0.5" y="0.5" width="429" height="265" rx="14"/>
+    </clipPath>
+    <clipPath id="cp-cube-light">
+      <rect x="0" y="0" width="430" height="136"/>
     </clipPath>
   </defs>
-  <g clip-path="url(#card-cube-light)">
-    <rect width="430" height="198" fill="#ffffff"/>
-    <rect x="0" y="0" width="4" height="198" fill="#0b6e4f"/>
+  <g clip-path="url(#cc-cube-light)">
+    <rect width="430" height="266" fill="#ffffff"/>
 
-    <g transform="translate(0, 14)"><polygon points="364.0,25.2 374.0,31.0 364.0,36.8 354.0,31.0" fill="#f1f4f9" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="354.0,31.0 364.0,36.8 354.0,42.6 344.0,36.8" fill="#b45309" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="344.0,36.8 354.0,42.6 344.0,48.4 334.0,42.6" fill="#f1f4f9" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="374.0,31.0 384.0,36.8 374.0,42.6 364.0,36.8" fill="#eaf0fd" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="364.0,36.8 374.0,42.6 364.0,48.4 354.0,42.6" fill="#f1f4f9" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="354.0,42.6 364.0,48.4 354.0,54.2 344.0,48.4" fill="#e6f4ee" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="384.0,36.8 394.0,42.6 384.0,48.4 374.0,42.6" fill="#f1f4f9" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="374.0,42.6 384.0,48.4 374.0,54.2 364.0,48.4" fill="#f1f4f9" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="364.0,48.4 374.0,54.2 364.0,60.0 354.0,54.2" fill="#eaf0fd" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="334.0,74.4 344.0,80.2 344.0,69.6 334.0,63.8" fill="#1d4ed8" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="334.0,63.8 344.0,69.6 344.0,59.0 334.0,53.2" fill="#f1f4f9" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="334.0,53.2 344.0,59.0 344.0,48.4 334.0,42.6" fill="#1d4ed8" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="344.0,80.2 354.0,86.0 354.0,75.4 344.0,69.6" fill="#f1f4f9" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="344.0,69.6 354.0,75.4 354.0,64.8 344.0,59.0" fill="#1d4ed8" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="344.0,59.0 354.0,64.8 354.0,54.2 344.0,48.4" fill="#f1f4f9" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="354.0,86.0 364.0,91.8 364.0,81.2 354.0,75.4" fill="#eaf0fd" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="354.0,75.4 364.0,81.2 364.0,70.6 354.0,64.8" fill="#1d4ed8" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="354.0,64.8 364.0,70.6 364.0,60.0 354.0,54.2" fill="#f1f4f9" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="394.0,74.4 384.0,80.2 384.0,69.6 394.0,63.8" fill="#0b6e4f" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="394.0,63.8 384.0,69.6 384.0,59.0 394.0,53.2" fill="#e6f4ee" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="394.0,53.2 384.0,59.0 384.0,48.4 394.0,42.6" fill="#f1f4f9" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="384.0,80.2 374.0,86.0 374.0,75.4 384.0,69.6" fill="#f1f4f9" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="384.0,69.6 374.0,75.4 374.0,64.8 384.0,59.0" fill="#0b6e4f" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="384.0,59.0 374.0,64.8 374.0,54.2 384.0,48.4" fill="#0b6e4f" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="374.0,86.0 364.0,91.8 364.0,81.2 374.0,75.4" fill="#0b6e4f" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="374.0,75.4 364.0,81.2 364.0,70.6 374.0,64.8" fill="#f1f4f9" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/><polygon points="374.0,64.8 364.0,70.6 364.0,60.0 374.0,54.2" fill="#e6f4ee" fill-opacity="0.82" stroke="#b6c2d0" stroke-width="0.9"/></g>
+    <!-- Top visual scene poster (no left accent bar!) -->
+    <g clip-path="url(#cp-cube-light)">
+      
+    <defs>
+      <radialGradient id="cb-glow-light" cx="50%" cy="55%" r="55%">
+        <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.16"/>
+        <stop offset="100%" stop-color="#eef2f8" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <rect x="0" y="0" width="430" height="136" fill="#eef2f8"/>
+    <circle cx="215" cy="68" r="110" fill="url(#cb-glow-light)"/>
+    <!-- floor shadow -->
+    <ellipse cx="215" cy="122" rx="48" ry="6.5" fill="#000000" opacity="0.11"/>
+    <!-- subtle motion arcs showing face turns -->
+    <path d="M 148 48 C 134 62, 138 84, 156 94" fill="none" stroke="#1d4ed8" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.6"/>
+    <path d="M 282 48 C 296 62, 292 84, 274 94" fill="none" stroke="#0b6e4f" stroke-width="1.2" stroke-dasharray="3 3" opacity="0.6"/>
+    <!-- floating cube with gentle vertical hover (entire cube + shadow stay cleanly inside y=10..128) -->
+    <g transform="translate(0, 3)">
+      <animateTransform attributeName="transform" type="translate" values="0,3; 0,-1; 0,3" dur="4.6s" repeatCount="indefinite"/>
+      <polygon points="215.0,19.8 229.2,27.7 215.0,35.6 200.8,27.7" fill="#f8fafc" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="200.8,27.7 215.0,35.6 200.8,43.5 186.6,35.6" fill="#fbbf24" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="186.6,35.6 200.8,43.5 186.6,51.4 172.4,43.5" fill="#f8fafc" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="229.2,27.7 243.4,35.6 229.2,43.5 215.0,35.6" fill="#2563eb" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="215.0,35.6 229.2,43.5 215.0,51.4 200.8,43.5" fill="#f8fafc" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="200.8,43.5 215.0,51.4 200.8,59.3 186.6,51.4" fill="#f8fafc" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="243.4,35.6 257.6,43.5 243.4,51.4 229.2,43.5" fill="#f8fafc" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="229.2,43.5 243.4,51.4 229.2,59.3 215.0,51.4" fill="#f97316" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="215.0,51.4 229.2,59.3 215.0,67.2 200.8,59.3" fill="#10b981" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="172.4,86.7 186.6,94.6 186.6,80.2 172.4,72.3" fill="#2563eb" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="172.4,72.3 186.6,80.2 186.6,65.8 172.4,57.9" fill="#ef4444" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="172.4,57.9 186.6,65.8 186.6,51.4 172.4,43.5" fill="#2563eb" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="186.6,94.6 200.8,102.5 200.8,88.1 186.6,80.2" fill="#2563eb" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="186.6,80.2 200.8,88.1 200.8,73.7 186.6,65.8" fill="#2563eb" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="186.6,65.8 200.8,73.7 200.8,59.3 186.6,51.4" fill="#fbbf24" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="200.8,102.5 215.0,110.4 215.0,96.0 200.8,88.1" fill="#f8fafc" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="200.8,88.1 215.0,96.0 215.0,81.6 200.8,73.7" fill="#2563eb" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="200.8,73.7 215.0,81.6 215.0,67.2 200.8,59.3" fill="#2563eb" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="257.6,86.7 243.4,94.6 243.4,80.2 257.6,72.3" fill="#10b981" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="257.6,72.3 243.4,80.2 243.4,65.8 257.6,57.9" fill="#10b981" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="257.6,57.9 243.4,65.8 243.4,51.4 257.6,43.5" fill="#f97316" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="243.4,94.6 229.2,102.5 229.2,88.1 243.4,80.2" fill="#10b981" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="243.4,80.2 229.2,88.1 229.2,73.7 243.4,65.8" fill="#10b981" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="243.4,65.8 229.2,73.7 229.2,59.3 243.4,51.4" fill="#f8fafc" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="229.2,102.5 215.0,110.4 215.0,96.0 229.2,88.1" fill="#fbbf24" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="229.2,88.1 215.0,96.0 215.0,81.6 229.2,73.7" fill="#10b981" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/><polygon points="229.2,73.7 215.0,81.6 215.0,67.2 229.2,59.3" fill="#ef4444" stroke="#0f172a" stroke-width="1.35" stroke-linejoin="round"/>
+    </g>
+    <!-- move notation badges -->
+    <text x="20" y="23" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="8" font-weight="600" letter-spacing="0.8" fill="#526071">EXACT INTEGER STATE</text>
+    <text x="410" y="124" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="0.8" fill="#0b6e4f">R · U · R' · U'</text>
+    </g>
+    <line x1="0" y1="136" x2="430" y2="136" stroke="#d6dee8" stroke-width="1"/>
 
-    <!-- eyebrow -->
-    <text x="24" y="32" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="0.9" fill="#0b6e4f">WEBGL · 3D SOLVER</text>
+    <!-- Bottom editorial card body -->
+    <text x="22" y="159" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.2" font-weight="600" letter-spacing="0.9" fill="#0b6e4f">WEBGL · 3D SOLVER</text>
+    <text x="408" y="159" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.2" fill="#758294">↗ LIVE · SOURCE</text>
 
-    <!-- title -->
-    <text x="24" y="60" font-family="Iowan Old Style, Charter, Georgia, Times New Roman, serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#102a5c">Cube<tspan font-size="13" dy="-7">3</tspan></text>
+    <text x="22" y="185" font-family="Iowan Old Style, Charter, Georgia, Times New Roman, serif" font-size="22" font-weight="700" letter-spacing="-0.4" fill="#0d1f3c">Cube<tspan font-size="13" dy="-7">3</tspan></text>
+    <text x="22" y="207" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">Exact integer 3×3 state, drag slices &amp; optimal solver.</text>
 
-    <!-- subtle live label -->
-    <text x="24" y="79" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" fill="#7b8796">garvit-pandia.github.io/cube  ·  source</text>
-
-    <!-- description lines -->
-    <text x="24" y="109" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">3×3 Rubik&#x27;s cube simulator with exact integer</text>
-    <text x="24" y="128" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" fill="#334155">state, drag-to-turn slices &amp; two-phase solver.</text>
-
-    <!-- bottom divider -->
-    <line x1="24" y1="145" x2="406" y2="145" stroke="#e9eef4" stroke-width="1"/>
-
-    <!-- tech pills -->
-    <rect x="24" y="156" width="48" height="21" rx="4" fill="#f1f4f9" stroke="#d2dae4" stroke-width="0.9"/><text x="48.0" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#334155">React</text><rect x="78.0" y="156" width="67" height="21" rx="4" fill="#f1f4f9" stroke="#d2dae4" stroke-width="0.9"/><text x="111.6" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#334155">Three.js</text><rect x="151.2" y="156" width="80" height="21" rx="4" fill="#f1f4f9" stroke="#d2dae4" stroke-width="0.9"/><text x="191.2" y="170" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#334155">TypeScript</text>
+    <rect x="22" y="228" width="48" height="21" rx="5" fill="#f1f4f8" stroke="#d6dee8" stroke-width="0.9"/><text x="45.8" y="242" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#334155">React</text><rect x="75.5" y="228" width="66" height="21" rx="5" fill="#f1f4f8" stroke="#d6dee8" stroke-width="0.9"/><text x="108.7" y="242" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#334155">Three.js</text><rect x="147.9" y="228" width="79" height="21" rx="5" fill="#f1f4f8" stroke="#d6dee8" stroke-width="0.9"/><text x="187.4" y="242" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Liberation Mono, Menlo, Consolas, monospace" font-size="9.5" font-weight="500" fill="#334155">TypeScript</text>
   </g>
-  <rect x="0.5" y="0.5" width="429" height="197" rx="10" fill="none" stroke="#d2dae4" stroke-width="1"/>
+  <rect x="0.5" y="0.5" width="429" height="265" rx="14" fill="none" stroke="#d6dee8" stroke-width="1"/>
 </svg>
